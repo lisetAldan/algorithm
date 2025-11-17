@@ -1,8 +1,8 @@
 # Algoritmos de Ordenamiento - Implementación Stepper
 
 ## Integrantes
-Sanchez, Rocio Micaela
-Aldana, Lisette angeles 
+- Sanchez, Rocio Micaela
+- Aldana, Lisette angeles 
 
 ## Algoritmos implementados
 - Bubble Sort 
